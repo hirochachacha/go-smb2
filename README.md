@@ -28,6 +28,10 @@ Requires Go 1.27 or later.
 
 `go get github.com/hirochachacha/go-smb2/v2`
 
+v1 is no longer maintained and gets no more fixes, including security fixes.
+New code should use v2, which is in beta: its API may still change between
+beta releases, so pin the version you use.
+
 Documentation
 -------------
 
